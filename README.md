@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Antreas! 👋
 
-<!--
-**antreaspetrou2005-tech/antreaspetrou2005-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electrical & Computer Engineering Student
 
-Here are some ideas to get you started:
+I'm an Electrical and Computer Engineering student at Aristotle University of Thessaloniki (AUTH), with an interest in embedded systems, electronics, and robotics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working on hands-on projects involving microcontrollers, sensors, and hardware-software integration.
+
+## Projects
+
+### ESP32 Self-Balancing Robot
+A two-wheeled robot prototype using an ESP32, MPU6050 IMU, and PID control.
+
+*Status: Work in progress.*
+
+### Smart Plant Monitoring System
+An ESP32-based system for monitoring temperature, humidity, and soil moisture, with automated watering and a Wi-Fi interface.
+
+---
+
+*More projects coming soon.*
